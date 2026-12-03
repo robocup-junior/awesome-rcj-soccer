@@ -65,6 +65,7 @@ Listed newest first. Years with local pages link into `years/`; newer years link
 
 ### Related lists
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Awesome Electronics](https://github.com/kitspace/awesome-electronics)
 - [Awesome Robotics](https://github.com/kiloreux/awesome-robotics)
 - [Awesome Mechanical Engineering Resources](https://github.com/m2n037/awesome-mecheng)
